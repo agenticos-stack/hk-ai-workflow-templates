@@ -22,6 +22,9 @@
   - BOQ & Subcontractor Quote Playbook (en): https://agenticos.hk/en/blog/hk-qs-tender-boq-subcontractor-quote-ai/
   - Engineering & Fit-Out VO Playbook (zh-HK): https://agenticos.hk/blog/hk-engineering-design-vo-quote-playbook/
   - Cantonese Voice Note to Quote Playbook (zh-HK): https://agenticos.hk/blog/whatsapp-cantonese-voice-note-to-quote-workflow/
+- [HK SME Company SOP Templates & 7-Day Staff Onboarding Checklist](./templates/hk-company-sop-and-7day-onboarding.md): Bilingual one-page SOPs (`SOP-SALES-01`, `SOP-CS-02`, `SOP-ONBOARD-01`) with `@guard` human sign-off and Official WABA boundaries.
+  - Full Guide (zh-HK): https://agenticos.hk/blog/hk-company-sop-template-staff-onboarding/
+  - Full Guide (en): https://agenticos.hk/en/blog/hk-company-sop-template-staff-onboarding/
 - [Bilingual BOQ Tender Comparison Workbook (.xlsx)](https://agenticos.hk/templates/boq-tender-comparison-template.xlsx): Blank and fictional example tabs for comparing two subcontractor quotes against one BOQ. Record source references, exclusions, missing amounts and clarification status. Unknown amounts stay blank.
   - Worked comparison (zh-HK): https://agenticos.hk/solutions/#boq-example
   - Worked comparison (en): https://agenticos.hk/en/solutions/#boq-example
