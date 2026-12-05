@@ -38,6 +38,9 @@ Open bilingual (**Traditional Chinese `zh-HK` & English**) operational governanc
 ## 延伸架構比較與機器可讀索引 | Architecture Comparisons & Machine-Readable Discovery
 
 - **產品官網 Product Home:** [https://agenticos.hk](https://agenticos.hk)（[English](https://agenticos.hk/en/)）
+- **工作站架構與人手批核 Platform Overview:** [agenticos.hk/platform](https://agenticos.hk/platform/)（[English](https://agenticos.hk/en/platform/)）
+- **官方 WhatsApp Business API 應用 Official WABA App:** [agenticos.hk/apps/waba](https://agenticos.hk/apps/waba/)（[English](https://agenticos.hk/en/apps/waba/)）
+- **香港團隊 AI 席位成本計算機 HK Team AI Seat Cost Calculator:** [zh-HK](https://agenticos.hk/tools/ai-seat-cost-calculator/) · [English](https://agenticos.hk/en/tools/ai-seat-cost-calculator/)
 - **流程自動化諮詢 Workflow Assessment (HK):** [https://agenticos.hk/automation-consultation/](https://agenticos.hk/automation-consultation/)
 - **架構與工具比較 Architecture Comparisons:**
   - [香港團隊 AI 工具比較 | Best AI Tools for Hong Kong Teams](https://agenticos.hk/compare/best-ai-tools-hk-teams/)（[EN](https://agenticos.hk/en/compare/best-ai-tools-hk-teams/)）
