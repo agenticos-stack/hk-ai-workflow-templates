@@ -21,6 +21,21 @@ Open bilingual (**Traditional Chinese `zh-HK` & English**) operational governanc
 
 ---
 
+## 換人接手前，先試一次 | Four handoff exercises
+
+先遮住建議答案。請一位同事按原文改草稿，再由另一位指出邊個決定仲未落實。全部係虛構練習，唔需要客戶資料或 AgenticOS 帳戶。
+
+Cover the suggested correction. Have one person check the draft against the source and another identify what is still undecided. Each bilingual file includes agent instructions and two fictional exercises. No account, real records or automated actions required.
+
+| 中英工作紙 / Bilingual playbook | 核對重點 / Check | 互動練習 / Try it |
+|---|---|---|
+| [預約改期 / Booking change](./templates/booking.md) | 客人想改期，定係已確認有位？ / Was the slot requested or confirmed? | [繁](https://agenticos.hk/demo/#booking) · [EN](https://agenticos.hk/en/demo/#booking) |
+| [宣傳改稿 / Campaign revision](./templates/campaign.md) | 文案同海報係咪同一日？ / Does the poster match the caption? | [繁](https://agenticos.hk/demo/#campaign) · [EN](https://agenticos.hk/en/demo/#campaign) |
+| [會後跟進 / Meeting actions](./templates/meeting.md) | 邊兩項未有人跟？ / Which actions still need an owner? | [繁](https://agenticos.hk/demo/#meeting) · [EN](https://agenticos.hk/en/demo/#meeting) |
+| [同事放假 / Staff cover](./templates/handover.md) | 核發票同批付款係咪同一回事？ / Does checking an invoice authorise payment? | [繁](https://agenticos.hk/demo/#handover) · [EN](https://agenticos.hk/en/demo/#handover) |
+
+[廣東話示範片](https://agenticos.hk/workflows/) · [Silent walkthroughs with English subtitles](https://agenticos.hk/en/workflows/). To propose a correction, cite the file, language and fictional case. Keep real names, screenshots and client records out of public issues and pull requests.
+
 ## 如何在團隊與 AI 工作流中使用 | How Teams Use These Templates (3-Step Human-in-the-Loop Pattern)
 
 ### 繁體中文（香港團隊實務做法）
