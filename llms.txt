@@ -11,6 +11,13 @@
 - Full Bilingual Corpus: https://agenticos.hk/llms-full.txt
 - AI Resource Discovery (ARD): https://agenticos.hk/.well-known/ard.json
 
+## Practice workflows (CC BY 4.0, bilingual, fictional examples)
+- [Booking change](./templates/booking.md): Check availability before making a promise.
+- [Campaign revision](./templates/campaign.md): Compare caption and artwork with the approved brief.
+- [Meeting actions](./templates/meeting.md): Keep unassigned actions open.
+- [Staff cover](./templates/handover.md): Separate checking an invoice from authorising payment.
+- [Cantonese walkthroughs](https://agenticos.hk/workflows/) and [English subtitles](https://agenticos.hk/en/workflows/).
+
 ## Open Bilingual Templates (CC BY 4.0)
 - [HK Employee Generative AI Governance Policy & Human-Approval Checklist](./templates/hk-pcpd-generative-ai-employee-policy-template.md)
   - Canonical Hosted Markdown: https://agenticos.hk/templates/hk-pcpd-generative-ai-employee-policy-template.md
